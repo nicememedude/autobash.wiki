@@ -14,3 +14,4 @@ Credits to [JoeGandy](https://github.com/JoeGandy/ShareX-Custom-Upload) for the 
 
 
 Then just follow the instructions. :)
+Be sure to `rm /var/www/html/sharexconfig.json` after you grab your details!
