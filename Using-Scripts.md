@@ -12,4 +12,5 @@ Credits to [JoeGandy](https://github.com/JoeGandy/ShareX-Custom-Upload) for the 
 
 `$ sudo bash sharex.sh`
 
+
 Then just follow the instructions. :)
