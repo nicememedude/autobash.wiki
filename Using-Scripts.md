@@ -11,4 +11,5 @@ Credits to [JoeGandy](https://github.com/JoeGandy/ShareX-Custom-Upload) for the 
 `$ sudo wget -O sharex.sh https://raw.githubusercontent.com/nicememedude/autobash/master/sharex.sh`
 
 `$ sudo bash sharex.sh`
+
 Then just follow the instructions. :)
